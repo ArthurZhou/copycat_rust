@@ -1,0 +1,18 @@
+[package]
+name = "copycat_rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+chrono = "0.4"
+fern = "0.6"
+log = "0.4"
+
+[profile.release]
+opt-level = "z"       # 优化大小
+lto = true             # 启用链接时优化
+codegen-units = 1      # 减少代码分块，有利于 LTO
+strip = "symbols"      # 剥离调试符号
+panic = "abort"        # 减小 panic 相关代码

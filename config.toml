@@ -1,0 +1,16 @@
+# 拷贝目标目录
+destination = "./desti"
+
+# 监控的目标盘符/目录
+targets = [
+    "F:\\",
+    "G:\\",
+    "H:\\"
+]
+
+# 优先拷贝的文件/目录名（包含匹配）
+priority = [
+    "EFI/BOOT/bootx64.efi",
+    "folder/a",
+    "data.db"
+]
